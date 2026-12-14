@@ -1,0 +1,234 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+
+  width: 80%;
+  margin: 0 auto;
+  background-color: aliceblue;
+    padding-bottom: 40px;
+
+}
+
+.first_section {
+  width: 75%;
+  text-align: center;
+  background-color: #315f91;
+
+  padding-bottom: 20px;
+  border-radius: 40px;
+  margin: 0 auto;
+  margin-bottom: 25px;
+
+}
+
+
+.container .first_section ul {
+
+  list-style: none;
+  padding: 0;
+}
+
+.container .first_section li {
+  display: inline;
+  margin: 0 10px;
+}
+
+.container .first_section li a {
+  color: white;
+  border: 1px solid white;
+  border-radius: 15px;
+  background-color: #315f91;
+  padding: 10px 20px;
+}
+
+
+
+.container .first_section p {
+  color: white;
+  margin-bottom: 40px;
+}
+
+
+.container .first_section h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* ---------------------------------------------------------------- */
+
+.second_section {
+  margin-bottom: 20px;
+  background-color: white;
+  overflow: auto;
+  width: 70%;
+  margin: 0 auto;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  padding: 20px 0;
+
+
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.second_section img {
+  border-radius: 100%;
+  width: 100px;
+  border-radius: 50%;
+  float: left;
+  margin: 0 15px 10px 0;
+}
+
+
+.container .second_section h2 {
+  color: #315f91;
+}
+
+.container .second_section span {
+  color: #315f91;
+
+}
+
+
+.container .second_section button {
+  background-color: #315f91;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 15px;
+  border: none;
+}
+
+
+
+
+/* ---------------------------------------------------------------- */
+
+.third_section {
+  background-color: white;
+  overflow: auto;
+  margin-bottom: 40px;
+  padding: 20px 0;
+  border: 1px solid rgba(49, 95, 145, 0.15);
+  border-radius: 30px;
+  width: 70%;
+  margin: 0 auto;
+}
+
+.third_section #demo {
+  color: #315f91;
+  text-align: left;
+
+}
+
+.third_section .card {
+
+  float: left;
+  border: 2px solid rgba(49, 95, 145, 0.15);
+  border-radius: 20px;
+  width: 23%;
+  margin: 10px;
+  padding: 0 40px;
+
+}
+
+.third_section .card h2 {
+  color: #315f91;
+  text-align: left;
+
+}
+
+/* ---------------------------------------------- */
+
+.forth_section {
+  width: 70%;
+  margin: 15px auto;
+  padding-left: 15px;
+  border: 1px solid rgba(49, 95, 145, 0.15);
+  border-radius: 20px;
+  background-color: white;
+}
+
+
+
+.forth_section .card1 {
+  overflow: auto;
+    border-left: 5px solid #315f91;
+  border-radius: 20px;
+margin-bottom: 20px;
+  padding: 10px 20px;
+}
+
+.cards{
+  background-color: white;
+  border: 2px solid rgba(49, 95, 145, 0.15);
+  border-radius: 20px;
+}
+
+
+.forth_section .card1 img {
+  width: 5%;
+  border: 3px solid black;
+  float: left;
+  margin: 15px 10px;
+
+}
+
+
+/* ---------------------------- */
+
+.fiveth_section{
+
+  color: white;
+  background-color: #315f91;
+  width: 70%;
+  margin: 40px auto;
+overflow: auto;
+/* margin-top: 40px; */
+padding: 20px 20px;
+border-radius: 20px;
+}
+
+
+.fiveth_section p,h2{
+  padding-left: 15px;
+
+}
+
+.fiveth_section li{
+
+  list-style: none;
+  float: left;
+  margin: 10px 10px;
+  padding: 10px 20px;
+  border: 1px solid white;
+  border-radius: 15px;
+}
+
+
+.fiveth_section a{
+  color: white;
+  
+}
+
+
+.six_sectoin{
+  width: 70%;
+  background-color: RGB(7, 26, 53);
+  text-align: center;
+  color: white;
+  margin: 0 auto;
+ padding: 20px 20px;
+  border-radius: 20px;
+}
+
+
+
+.six_sectoin span{
+
+  color: cyan;
+
+}
